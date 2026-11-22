@@ -29,7 +29,7 @@ My hands are tied as I hit a brick wall and get stuck between a rock and a hard 
 
 ### Process
 
-<details>
+<details class="reveal">
   <summary>Show process recordings</summary>
   <div class="img-table">
     <%= (video "/cc/constraints/constraints.p1.mp4") %>
