@@ -12,5 +12,4 @@
   <%= (video "/cc/chladni/chladni.chladni.mp4") %>
 </details>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/placenta.glsl" "code") %>
-
+<%= (external-link "https://git.ediblemonad.dev/art-playground-love/tree/art/chladni" "code") %>
