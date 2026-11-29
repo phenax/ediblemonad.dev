@@ -248,7 +248,7 @@ li:has(.card) {
 }
 
 .img-table>* {
-  flex: 1 1 calc(50% - var(--tbl-gap)/2);
+  flex: 1 1 calc((100%/2) - var(--tbl-gap)/2);
 }
 
 .header-secondary {
