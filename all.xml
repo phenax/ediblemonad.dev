@@ -656,32 +656,30 @@ another butterfly... turning into... eh I'm bored.</p>
 
 ]]>
 </description></item>
-<item><guid>systems</guid>
-<title>Systems (collection)</title>
-<link>https://ediblemonad.dev/creative-coding/systems</link>
-<comments>https://ediblemonad.dev/creative-coding/systems</comments>
+<item><guid>fractals</guid>
+<title>Fractals (collection)</title>
+<link>https://ediblemonad.dev/creative-coding/fractals</link>
+<comments>https://ediblemonad.dev/creative-coding/fractals</comments>
 
 <description>
 <![CDATA[
-<h1 id="systems-collection">Systems (collection)</h1>
+<h1 id="fractals-collection">Fractals (collection)</h1>
 <div class="img-table">
-  <div><h3>Geomorphology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p4.webp"><img src="/cc/walker/walker.p4.webp" alt="Geomorphology p4" loading="lazy"></img></a></div></div>
-  <div><h3>Phytology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p1.webp"><img src="/cc/walker/walker.p1.webp" alt="Phytology p1" loading="lazy"></img></a></div></div>
-  <div><h3>Hematology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p5.webp"><img src="/cc/walker/walker.p5.webp" alt="Hematology p5" loading="lazy"></img></a></div></div>
-  <div><h3>Urbanism</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p3.webp"><img src="/cc/walker/walker.p3.webp" alt="Urbanism p3" loading="lazy"></img></a></div></div>
+  <div><h3>Candle flame</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p1.webp"><img src="/cc/fractals/fractal.p1.webp" alt="Candle flame p1" loading="lazy"></img></a></div></div>
+  <div><h3>Web</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p8.webp"><img src="/cc/fractals/fractal.p8.webp" alt="Web p8" loading="lazy"></img></a></div></div>
+  <div><h3>Scars</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p4.webp"><img src="/cc/fractals/fractal.p4.webp" alt="Scars p4" loading="lazy"></img></a></div></div>
+  <div><h3>Adopted moth</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p2.webp"><img src="/cc/fractals/fractal.p2.webp" alt="Adopted moth p2" loading="lazy"></img></a></div></div>
 
-  <div><h3>Engineering</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p6.webp"><img src="/cc/walker/walker.p6.webp" alt="Engineering p6" loading="lazy"></img></a></div></div>
-  <div><h3>Papyrology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p10.webp"><img src="/cc/walker/walker.p10.webp" alt="Papyrology p10" loading="lazy"></img></a></div></div>
-  <div><h3>Epidemiology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p8.webp"><img src="/cc/walker/walker.p8.webp" alt="Epidemiology p8" loading="lazy"></img></a></div></div>
-  <div><h3>Manufacturing</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p2.webp"><img src="/cc/walker/walker.p2.webp" alt="Manufacturing p2" loading="lazy"></img></a></div></div>
-  <div><h3>Electronics</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p11.webp"><img src="/cc/walker/walker.p11.webp" alt="Electronics p11" loading="lazy"></img></a></div></div>
-  <div><h3>Theology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p7.webp"><img src="/cc/walker/walker.p7.webp" alt="Theology p7" loading="lazy"></img></a></div></div>
+  <div><h3>Warp</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p5.webp"><img src="/cc/fractals/fractal.p5.webp" alt="Warp p5" loading="lazy"></img></a></div></div>
+  <div><h3>The eye</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p7.webp"><img src="/cc/fractals/fractal.p7.webp" alt="The eye p7" loading="lazy"></img></a></div></div>
+  <div><h3>Ornaments</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p3.webp"><img src="/cc/fractals/fractal.p3.webp" alt="Ornaments p3" loading="lazy"></img></a></div></div>
+  <div><h3>Hourglass</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p6.webp"><img src="/cc/fractals/fractal.p6.webp" alt="Hourglass p6" loading="lazy"></img></a></div></div>
 
 </div>
 
 <br />
 
-<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/walker">code</a></p>
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/fractal">code</a></p>
 
 ]]>
 </description></item>
@@ -722,30 +720,32 @@ another butterfly... turning into... eh I'm bored.</p>
 
 ]]>
 </description></item>
-<item><guid>fractals</guid>
-<title>Fractals (collection)</title>
-<link>https://ediblemonad.dev/creative-coding/fractals</link>
-<comments>https://ediblemonad.dev/creative-coding/fractals</comments>
+<item><guid>systems</guid>
+<title>Systems (collection)</title>
+<link>https://ediblemonad.dev/creative-coding/systems</link>
+<comments>https://ediblemonad.dev/creative-coding/systems</comments>
 
 <description>
 <![CDATA[
-<h1 id="fractals-collection">Fractals (collection)</h1>
+<h1 id="systems-collection">Systems (collection)</h1>
 <div class="img-table">
-  <div><h3>Candle flame</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p1.webp"><img src="/cc/fractals/fractal.p1.webp" alt="Candle flame p1" loading="lazy"></img></a></div></div>
-  <div><h3>Web</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p8.webp"><img src="/cc/fractals/fractal.p8.webp" alt="Web p8" loading="lazy"></img></a></div></div>
-  <div><h3>Scars</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p4.webp"><img src="/cc/fractals/fractal.p4.webp" alt="Scars p4" loading="lazy"></img></a></div></div>
-  <div><h3>Adopted moth</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p2.webp"><img src="/cc/fractals/fractal.p2.webp" alt="Adopted moth p2" loading="lazy"></img></a></div></div>
+  <div><h3>Geomorphology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p4.webp"><img src="/cc/walker/walker.p4.webp" alt="Geomorphology p4" loading="lazy"></img></a></div></div>
+  <div><h3>Phytology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p1.webp"><img src="/cc/walker/walker.p1.webp" alt="Phytology p1" loading="lazy"></img></a></div></div>
+  <div><h3>Hematology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p5.webp"><img src="/cc/walker/walker.p5.webp" alt="Hematology p5" loading="lazy"></img></a></div></div>
+  <div><h3>Urbanism</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p3.webp"><img src="/cc/walker/walker.p3.webp" alt="Urbanism p3" loading="lazy"></img></a></div></div>
 
-  <div><h3>Warp</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p5.webp"><img src="/cc/fractals/fractal.p5.webp" alt="Warp p5" loading="lazy"></img></a></div></div>
-  <div><h3>The eye</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p7.webp"><img src="/cc/fractals/fractal.p7.webp" alt="The eye p7" loading="lazy"></img></a></div></div>
-  <div><h3>Ornaments</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p3.webp"><img src="/cc/fractals/fractal.p3.webp" alt="Ornaments p3" loading="lazy"></img></a></div></div>
-  <div><h3>Hourglass</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/fractals/fractal.p6.webp"><img src="/cc/fractals/fractal.p6.webp" alt="Hourglass p6" loading="lazy"></img></a></div></div>
+  <div><h3>Engineering</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p6.webp"><img src="/cc/walker/walker.p6.webp" alt="Engineering p6" loading="lazy"></img></a></div></div>
+  <div><h3>Papyrology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p10.webp"><img src="/cc/walker/walker.p10.webp" alt="Papyrology p10" loading="lazy"></img></a></div></div>
+  <div><h3>Epidemiology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p8.webp"><img src="/cc/walker/walker.p8.webp" alt="Epidemiology p8" loading="lazy"></img></a></div></div>
+  <div><h3>Manufacturing</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p2.webp"><img src="/cc/walker/walker.p2.webp" alt="Manufacturing p2" loading="lazy"></img></a></div></div>
+  <div><h3>Electronics</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p11.webp"><img src="/cc/walker/walker.p11.webp" alt="Electronics p11" loading="lazy"></img></a></div></div>
+  <div><h3>Theology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p7.webp"><img src="/cc/walker/walker.p7.webp" alt="Theology p7" loading="lazy"></img></a></div></div>
 
 </div>
 
 <br />
 
-<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/fractal">code</a></p>
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/walker">code</a></p>
 
 ]]>
 </description></item>
