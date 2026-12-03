@@ -134,8 +134,7 @@ another butterfly... turning into... eh I'm bored.</p>
 <h1 id="avoidance">Avoidance</h1>
 <div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" loading="lazy"></img></a></div>
 
-<p>This one hiding spot trick will win you the pro hide-n-seek
-championship. The prize is despair.</p>
+<p>I like it here. Kinda cozy. Can't stay forever, though.</p>
 <p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/ribs/ribs.glsl">code</a></p>
 
 ]]>
@@ -162,6 +161,21 @@ championship. The prize is despair.</p>
 </div>
 
 <p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/circles">code</a></p>
+
+]]>
+</description></item>
+<item><guid>shells</guid>
+<title>Shells</title>
+<link>https://ediblemonad.dev/creative-coding/shells</link>
+<comments>https://ediblemonad.dev/creative-coding/shells</comments>
+
+<description>
+<![CDATA[
+<h1 id="shells">Shells</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/shells.shells.webp"><img src="/cc/shells.shells.webp" alt="Shells" loading="lazy"></img></a></div>
+
+<p>Things getting complicated? Another coat of paint oughta do it.</p>
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/shells/shells.glsl">code</a></p>
 
 ]]>
 </description></item>

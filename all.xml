@@ -6,6 +6,21 @@
 <title>Ediblemonad</title>
 <link>https://ediblemonad.dev</link></image>
 
+<item><guid>2026-12-04-i-m-listening-to</guid>
+<title>I&#x27;m listening to...</title>
+<link>https://ediblemonad.dev/music/2026-12-04-i-m-listening-to</link>
+<comments>https://ediblemonad.dev/music/2026-12-04-i-m-listening-to</comments>
+<pubDate>2026-12-04</pubDate>
+<description>
+<![CDATA[
+<h1 id="im-listening-to">I'm listening to...</h1>
+<p>Been listening to the album
+<a target="_blank _parent" rel="noopener" href="https://kscopemusic.bandcamp.com/album/magnolia-deluxe-edition">Magnolia
+by Pineapple Thief</a> recently. It's a new band for me so looking
+forward to catching up with the rest of their discography.</p>
+
+]]>
+</description></item>
 <item><guid>2026-10-05-kph40-is-fun</guid>
 <title>KPH40 is fun</title>
 <link>https://ediblemonad.dev/music/2026-10-05-kph40-is-fun</link>
@@ -693,8 +708,7 @@ another butterfly... turning into... eh I'm bored.</p>
 <h1 id="avoidance">Avoidance</h1>
 <div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" loading="lazy"></img></a></div>
 
-<p>This one hiding spot trick will win you the pro hide-n-seek
-championship. The prize is despair.</p>
+<p>I like it here. Kinda cozy. Can't stay forever, though.</p>
 <p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/ribs/ribs.glsl">code</a></p>
 
 ]]>
@@ -721,6 +735,21 @@ championship. The prize is despair.</p>
 </div>
 
 <p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/circles">code</a></p>
+
+]]>
+</description></item>
+<item><guid>shells</guid>
+<title>Shells</title>
+<link>https://ediblemonad.dev/creative-coding/shells</link>
+<comments>https://ediblemonad.dev/creative-coding/shells</comments>
+
+<description>
+<![CDATA[
+<h1 id="shells">Shells</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/shells.shells.webp"><img src="/cc/shells.shells.webp" alt="Shells" loading="lazy"></img></a></div>
+
+<p>Things getting complicated? Another coat of paint oughta do it.</p>
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/shells/shells.glsl">code</a></p>
 
 ]]>
 </description></item>
@@ -1288,7 +1317,7 @@ branches that felt surprisingly strong, almost like a bit of thread. I
 looked up and there was this magestic web between 2 trees with a giant
 yellow, black patterned spider with a red dot on it's butt. That butt
 comment felt innapropriate the moment I realized that it was a lady I
-was looking at and the male of the spicies was the much smaller spider
+was looking at and the male of the species was the much smaller spider
 on the web that I didn't even notice at first. Again scary as hell but I
 couldn't stop looking. The patterns and her leg movements were
 mesmerizing.</p>
