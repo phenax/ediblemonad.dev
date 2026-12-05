@@ -626,18 +626,22 @@ and a hard place</p>
 ]]>
 </description></item>
 <item><guid>kaleidoblot</guid>
-<title>Kaleidoblot</title>
+<title>Kaleidoblot (collection)</title>
 <link>https://ediblemonad.dev/creative-coding/kaleidoblot</link>
 <comments>https://ediblemonad.dev/creative-coding/kaleidoblot</comments>
 
 <description>
 <![CDATA[
-<h1 id="kaleidoblot">Kaleidoblot</h1>
-<p>I see a butterfly... turning into another butterfly... turning into
-another butterfly... turning into... eh I'm bored.</p>
-<div class="image-container"><video src="/cc/kaleidoblot.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+<h1 id="kaleidoblot-collection">Kaleidoblot (collection)</h1>
+<div class="img-table">
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p3.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p4.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p1.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p2.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
 
-<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/kaleidos.glsl">code</a></p>
+</div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/fractal">code</a></p>
 
 ]]>
 </description></item>
@@ -778,11 +782,11 @@ another butterfly... turning into... eh I'm bored.</p>
 <div class="img-table">
   <div><h3>Geomorphology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p4.webp"><img src="/cc/walker/walker.p4.webp" alt="Geomorphology p4" loading="lazy"></img></a></div></div>
   <div><h3>Phytology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p1.webp"><img src="/cc/walker/walker.p1.webp" alt="Phytology p1" loading="lazy"></img></a></div></div>
-  <div><h3>Hematology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p5.webp"><img src="/cc/walker/walker.p5.webp" alt="Hematology p5" loading="lazy"></img></a></div></div>
+  <div><h3>Papyrology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p10.webp"><img src="/cc/walker/walker.p10.webp" alt="Papyrology p10" loading="lazy"></img></a></div></div>
   <div><h3>Urbanism</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p3.webp"><img src="/cc/walker/walker.p3.webp" alt="Urbanism p3" loading="lazy"></img></a></div></div>
 
   <div><h3>Engineering</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p6.webp"><img src="/cc/walker/walker.p6.webp" alt="Engineering p6" loading="lazy"></img></a></div></div>
-  <div><h3>Papyrology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p10.webp"><img src="/cc/walker/walker.p10.webp" alt="Papyrology p10" loading="lazy"></img></a></div></div>
+  <div><h3>Hematology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p5.webp"><img src="/cc/walker/walker.p5.webp" alt="Hematology p5" loading="lazy"></img></a></div></div>
   <div><h3>Epidemiology</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p8.webp"><img src="/cc/walker/walker.p8.webp" alt="Epidemiology p8" loading="lazy"></img></a></div></div>
   <div><h3>Manufacturing</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p2.webp"><img src="/cc/walker/walker.p2.webp" alt="Manufacturing p2" loading="lazy"></img></a></div></div>
   <div><h3>Electronics</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/walker/walker.p11.webp"><img src="/cc/walker/walker.p11.webp" alt="Electronics p11" loading="lazy"></img></a></div></div>
@@ -2880,6 +2884,34 @@ language features and standard library, we make up for in the variety of
 libraries just an npm install away, and the strong community constantly
 working towards “Making JS great again”. So let’s build a wall together
 between us and bad code. Covfefe.</p>
+
+]]>
+</description></item>
+<item><guid>2026-12-04-gta-6</guid>
+<title>GTA 6</title>
+<link>https://ediblemonad.dev/games/2026-12-04-gta-6</link>
+<comments>https://ediblemonad.dev/games/2026-12-04-gta-6</comments>
+<pubDate>2026-12-04</pubDate>
+<description>
+<![CDATA[
+<h1 id="gta-6">GTA 6</h1>
+<p>Breaking news, the game that everyone knew would be good is good.
+CoOL. God damn it. Part of me really wanted to not like this game. But
+yeah, it's true. It's a good game.</p>
+<p>The main missions are okay so far but the gold is in the
+side-missions and random things that you stumble upon while playing. The
+world feels real, everyone in the world feels alive and it feels like
+they really have their own complex lives to live. The random
+conversations you overhear NPCs having amongst themselves in the world
+is also quite fun.</p>
+<p>One thing that sucks about the game, the slow RDR 2 control style.
+The only thing I didn't like about RDR 2 is also the thing I don't like
+about GTA 6. Sometimes it's just frustrating to have to wait for the
+animation for the first cancelled action to finish before you do the
+next one.</p>
+<p>The one thing I wish they had brought back from RDR 2 instead of the
+controls is the god damn lasso. Oh how much fun it would've been to
+lasso random pedestrians.</p>
 
 ]]>
 </description></item>
