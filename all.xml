@@ -635,9 +635,12 @@ and a hard place</p>
 <h1 id="kaleidoblot-collection">Kaleidoblot (collection)</h1>
 <div class="img-table">
   <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p3.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
-  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p4.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p6.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
   <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p1.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
   <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p2.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p4.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
+  <div class="image-container"><video src="/cc/kaleidos/kaleidoscope.p5.mp4" loading="lazy" preload="none" controls="true" autoplay="autoplay" muted="true" loop="loop"></video></div>
 
 </div>
 
