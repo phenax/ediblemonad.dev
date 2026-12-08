@@ -1,8 +1,15 @@
 :root {
-  --color-accent: #00a080;
   --page-h-padding: 1.7rem;
   --page-v-padding: 1.3rem;
   --page-max-width: 1000px;
+
+  font-size: 14px;
+  font-family: monospace;
+  color: var(--color-foreground-default);
+}
+
+:root {
+  --color-accent: #00a080;
   --color-gray-1: #111;
   --color-gray-2: #222;
   --color-gray-3: #333;
@@ -15,10 +22,15 @@
   --color-foreground-light: var(--color-foreground-default);
   --color-foreground-codeblock: #efefef;
   --color-border: #99aa99;
+}
 
-  font-size: 14px;
-  font-family: monospace;
-  color: var(--color-foreground-default);
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background-1: #0d0f0e;
+    --color-background-codeinline: #161616;
+    --color-foreground-default: #fff;
+    --color-border: #222;
+  }
 }
 
 html,

@@ -144,7 +144,6 @@
                                            :data-reactions-enabled "1"
                                            :data-emit-metadata "0"
                                            :data-input-position "top"
-                                           :data-theme "noborder_light"
                                            :data-lang "en"
                                            :crossorigin "anonymous"
                                            :async "async"})))})
