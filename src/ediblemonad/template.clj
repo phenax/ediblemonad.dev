@@ -89,8 +89,10 @@
                   (elem :audio (merge attrs {:src src :controls true}))))
    :video (fn [src & [attrs]]
             (elem :div {:class "image-container"}
-                  (elem :video (merge attrs {:src src :loading "lazy" :preload "none"
-                                             :controls true :autoplay "autoplay" :muted "true" :loop "loop"}))))
+                  (elem :video (merge attrs
+                                      {:src src :loading "lazy" :controls true :loop "loop"}
+                                      (if (nil? (:autoplay attrs)) {}
+                                          {:preload "none" :autoplay "autoplay" :muted "true"})))))
    :build-year (fn [] (.format (java.text.SimpleDateFormat. "yyyy") (new java.util.Date)))
    :inline-article-card (fn [{:keys [open-text]} ^Page {:keys [route route-cfg slug embedded-content date]}]
                           (let [href (get-page-link route-cfg route slug)]
