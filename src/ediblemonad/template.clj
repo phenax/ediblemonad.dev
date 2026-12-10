@@ -165,3 +165,17 @@
         embedded (eval-template-file (:source page) config (merge bindings {:embedded? true}))]
     (merge page {:content content :embedded-content (:content embedded) :meta meta})))
 
+#_(comment
+    :blog-post-json-ld-script (fn [page]
+                                (elem :script {:type "application/ld+json"}
+                                      (json/write-str {"@context" "https://schema.org"
+                                                       "@type" "BlogPosting"
+                                                       "headline" (:title @(:meta context))
+                                                       "description" (:description @(:meta context))
+                                                       "datePublished" (:date page)
+                                                       "author" {"@type" "Person"
+                                                                 "name" "Akshay Nair"
+                                                                 "url" "https://ediblemonad.dev"}
+                                                       "mainEntityOfPage" {"@type" "WebPage"
+                                                                           "@id" "https://example.com"}}))))
+

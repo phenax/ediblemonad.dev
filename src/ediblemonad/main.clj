@@ -60,16 +60,15 @@
        (map (fn [[route route-cfg]] (route->pages route (mk-route-config route-cfg) config)))
        flatten))
 
-(defn exec-pandoc [^String inputfile ^String outputfile ^Configuration {:keys [title-prefix template headers footers stylesheets metadata]} & [{:keys [shift-heading-level-by standalone?]}]]
+(defn exec-pandoc [^String inputfile ^String outputfile ^Configuration {:keys [title-suffix template headers footers stylesheets metadata]} & [{:keys [shift-heading-level-by standalone?]}]]
   (let [mkargs (fn [arg vals] (->> (remove nil? vals) (map #(conj [arg] %)) flatten))
         args (flatten ["--from=gfm" "--to=html" (if standalone? "--standalone" [])
                        (str "--shift-heading-level-by=" (or shift-heading-level-by 0))
-                       (mkargs "--title-prefix" [title-prefix])
                        (mkargs "--css" stylesheets)
                        (mkargs "--template" [template])
                        (mkargs "--include-before-body" (or headers []))
                        (mkargs "--include-after-body" (or footers []))
-                       (mkargs "--metadata" (map (fn [[k v]] (str (name k) ":" v)) metadata))
+                       (mkargs "--metadata" (map (fn [[k v]] (str (name k) ":" v)) (merge metadata {:title-suffix title-suffix :lang "en"})))
                        (str inputfile) "--output" (str outputfile)])
         {:keys [exit err]} (apply sh "pandoc" args)]
     (when (not (zero? exit))

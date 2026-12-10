@@ -16,8 +16,10 @@
   $endif$
   $if(description-meta)$
   <meta name="description" content="$description-meta$" />
+  <meta property="og:description" content="$description-meta$" />
   $endif$
-  <title>$if(title-prefix)$$title-prefix$ - $endif$$pagetitle$</title>
+  <title>$pagetitle$$if(title-suffix)$ - $title-suffix$$endif$</title>
+  <meta property="og:title" content="$pagetitle$" />
   <style>
     *,
     *::before,

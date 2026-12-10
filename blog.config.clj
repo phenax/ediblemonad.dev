@@ -1,7 +1,7 @@
 {:output-dir "build"
  :pages-dir "pages"
  :static-dir "static"
- :title-prefix "Akshay"
+ :title-suffix "Akshay"
  :headers ["pages/header.html"]
  :footers ["pages/footer.html"]
  :template "pages/template.html"
@@ -10,6 +10,7 @@
  :exclude-from-rss [:projects]
  :routes {:home {:output "index.html"}
           :rss {}
+          :404 {}
           :blog {:type :articles}
           :coding4fun {:type :articles}
           :creative-coding {:type :articles :article-slug #"^\d+-(.*)"}

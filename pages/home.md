@@ -1,4 +1,4 @@
-<% (meta {:pagetitle "My place"}) %>
+<% (meta {:pagetitle "Home"}) %>
 
 # Hey there, I'm Akshay
 
