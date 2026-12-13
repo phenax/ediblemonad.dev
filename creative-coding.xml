@@ -146,6 +146,20 @@ and a hard place</p>
 
 ]]>
 </description></item>
+<item><guid>sandsoftime</guid>
+<title>Sands of time</title>
+<link>https://ediblemonad.dev/creative-coding/sandsoftime</link>
+<comments>https://ediblemonad.dev/creative-coding/sandsoftime</comments>
+
+<description>
+<![CDATA[
+<h1 id="sands-of-time">Sands of time</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/sandsoftime.sandsoftime.webp"><img style="max-width: 460px;" src="/cc/sandsoftime.sandsoftime.webp" alt="Sands of time" loading="lazy"></img></a></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/sandsoftime/sandsoftime.glsl">code</a></p>
+
+]]>
+</description></item>
 <item><guid>circles</guid>
 <title>Circles (collection)</title>
 <link>https://ediblemonad.dev/creative-coding/circles</link>
