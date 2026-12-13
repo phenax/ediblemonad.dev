@@ -251,6 +251,10 @@ li:has(.card) {
   max-width: 720px;
 }
 
+.image-container dialog img {
+  max-width: 100%;
+}
+
 .img-table {
   display: flex;
   flex-wrap: wrap;
@@ -262,6 +266,48 @@ li:has(.card) {
 
 .img-table>* {
   flex: 1 1 calc((100%/2) - var(--tbl-gap)/2);
+}
+
+dialog {
+  background: rgba(0, 0, 0, 0.4);
+  border: none;
+  padding: 0;
+  margin: auto;
+  max-width: calc(100% - 2em - 6px);
+  max-height: calc(100% - 4em);
+  overscroll-behavior: contain;
+  overflow: auto;
+}
+
+.image-show {
+  background: none;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog .dialog-button {
+  background: none;
+  color: var(--color-accent);
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+  font-weight: bolder;
+  padding: 0.4rem 1rem;
+}
+
+dialog .dialog-actions {
+  position: fixed;
+  top: 0;
+  right: 0;
 }
 
 .header-secondary {

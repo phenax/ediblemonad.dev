@@ -68,7 +68,7 @@
    (elem :rss {:version "2.0" :xmlns:atom "http://www.w3.org/2005/Atom"}
          (gen-rss-channel-xml page articles opts))))
 
-(defn external-link [href text] (make-link href text {:target "_blank _parent" :rel "noopener"}))
+(defn external-link [href text & [attrs]] (make-link href text (merge {:target "_blank _parent" :rel "noopener"} attrs)))
 
 (defn default-bindings [^Configuration config ^hash-map context]
   {:get-link (fn [s & args]
@@ -84,6 +84,15 @@
    :image (fn [src title & [attrs]]
             (elem :div {:class "image-container"}
                   (external-link src (elem :img (merge attrs {:src src :alt title :loading "lazy"})))))
+   :image-preview (fn [src title & [attrs]]
+                    (elem :div {:class "image-container"}
+                          (elem :button {:type "button" :class "image-show" :command "show-modal" :commandfor src}
+                                (elem :img (merge attrs {:src src :alt title :loading "lazy"})))
+                          (elem :dialog {:id src :class "fullscreen" :closedby "any"}
+                                (elem :div {:class "dialog-actions"}
+                                      (external-link src "download" {:class "dialog-button"})
+                                      (elem :button {:type "button" :class "dialog-button" :command "request-close" :commandfor src} "✖ close"))
+                                (elem :img {:src src :alt title}))))
    :audio (fn [src & [attrs]]
             (elem :div {:class "image-container"}
                   (elem :audio (merge attrs {:src src :controls true}))))
