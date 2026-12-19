@@ -10,7 +10,7 @@
  :exclude-from-rss [:projects]
  :routes {:home {:output "index.html"}
           :rss {}
-          :404 {}
+          :404 {:output "404.html"}
           :blog {:type :articles}
           :coding4fun {:type :articles}
           :creative-coding {:type :articles :article-slug #"^\d+-(.*)"}

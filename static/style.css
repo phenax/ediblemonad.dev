@@ -120,6 +120,19 @@ footer hr {
   padding: 0 !important;
 }
 
+.card-container.card-container-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  --tbl-gap: 1.2rem;
+  gap: var(--tbl-gap);
+  padding-top: 1rem;
+}
+
+.card-container.card-container-2>* {
+  flex: 1 1 calc((100%/2) - var(--tbl-gap)/2);
+}
+
 .math {
   background-color: var(--color-background-codeinline);
 }

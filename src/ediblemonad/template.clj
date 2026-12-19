@@ -129,7 +129,8 @@
                        (elem :link {:rel "alternate" :type "application/rss+xml" :href link :title link-name})
                        (if (:hide-rss-link opts) ""
                            (elem :div {:style "text-align: right;"} (external-link link "RSS")))
-                       (apply elem :ul {:class "card-container"}
+                       (apply elem :ul {:class (str "card-container "
+                                                    (if (:columns opts) (str "card-container-" (:columns opts)) ""))}
                               (map #(render-item opts %) (:articles page))))))
    :breadcrumbs (fn [{:keys [route route-cfg slug index?]}]
                   (let [home-link (make-link "/" "home")
