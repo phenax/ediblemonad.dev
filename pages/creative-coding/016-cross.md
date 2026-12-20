@@ -1,4 +1,4 @@
-# Cross
+# Diffusion
 
 <%= (video "/cc/cross.mp4") %>
 
