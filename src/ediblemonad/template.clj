@@ -83,7 +83,7 @@
            ([] @(:meta context)))
    :image (fn [src title & [attrs]]
             (elem :div {:class "image-container"}
-                  (external-link src (elem :img (merge attrs {:src src :alt title :loading "lazy"})))))
+                  (external-link src (elem :img (merge attrs {:src src :alt title :title title :loading "lazy"})))))
    :image-preview (fn [src title & [attrs]]
                     (elem :div {:class "image-container"}
                           (elem :button {:type "button" :class "image-show" :command "show-modal" :commandfor src}
