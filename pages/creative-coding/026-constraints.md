@@ -5,7 +5,6 @@
   <%= (image "/cc/constraints/constraints.p3.webp" "Constraints p3") %>
   <%= (image "/cc/constraints/constraints.p2.webp" "Constraints p2") %>
   <%= (image "/cc/constraints/constraints.p6.webp" "Constraints p6") %>
-  <%= (image "/cc/constraints/constraints.p5.webp" "Constraints p5") %>
 </div>
 <% ) %>
 

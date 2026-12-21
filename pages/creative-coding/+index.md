@@ -2,5 +2,5 @@
 
 Creating art with code and mathematics
 
-<%= (show-articles page inline-article-card) %>
+<%= (show-articles page inline-article-card {:open-text "See more..."}) %>
 

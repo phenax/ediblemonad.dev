@@ -109,7 +109,7 @@
                                   "\n\n" embedded-content "\n\n" (elem :div {:class "post-date"} date)
                                   (elem :div {:class "inline-card-footer"}
                                         (when (:article-pages? route-cfg)
-                                          (make-link href (or open-text "open/comment") {:class "inline-card-footer-open-link"}))))))
+                                          (make-link href (or open-text "open/comment ⇒") {:class "inline-card-footer-open-link"}))))))
    :link-article-card (fn [_opts ^Page {:keys [meta route output route-cfg slug date]}]
                         (let [{:keys [title description]} @meta
                               href (get-page-link route-cfg route slug)]

@@ -9,11 +9,11 @@ An exploration of randomness
   <%= (image "/cc/entropy/entropy.p5.webp" "Separation p5") %>
   <%= (image "/cc/entropy/entropy.p7.webp" "Blossom p7") %>
   <%= (image "/cc/entropy/entropy.p2.webp" "Stains p2") %>
+  <%= (image "/cc/entropy/entropy.p4.webp" "Halo p4") %>
+  <%= (image "/cc/entropy/entropy.p8.webp" "Friction p8") %>
 <% (when (not embedded?) %>
   <%= (image "/cc/entropy/entropy.p1.webp" "Accretion p1") %>
-  <%= (image "/cc/entropy/entropy.p4.webp" "Halo p4") %>
   <%= (image "/cc/entropy/entropy.p6.webp" "Taste p6") %>
-  <%= (image "/cc/entropy/entropy.p8.webp" "Friction p8") %>
 <% ) %>
 </div>
 

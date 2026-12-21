@@ -4,7 +4,6 @@
 <div class="img-table">
   <%= (image "/cc/paint/paint.p3.webp" "Paint p3") %>
   <%= (image "/cc/paint/paint.p2.webp" "Paint p2") %>
-  <%= (image "/cc/paint/paint.p1.webp" "Paint p1") %>
   <%= (image "/cc/paint/paint.p9.webp" "Paint p9") %>
 </div>
 <% ) %>
