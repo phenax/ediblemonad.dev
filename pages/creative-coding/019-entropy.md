@@ -12,6 +12,7 @@ An exploration of randomness
   <%= (image "/cc/entropy/entropy.p6.webp" "Butterfly p6") %>
   <%= (image "/cc/entropy/entropy.p9.webp" "Echoes p9") %>
 <% (when (not embedded?) %>
+  <%= (image "/cc/entropy/entropy.p10.webp" "Bubblegum p10") %>
   <%= (image "/cc/entropy/entropy.p4.webp" "Halo p4") %>
   <%= (image "/cc/entropy/entropy.p8.webp" "Friction p8") %>
   <%= (image "/cc/entropy/entropy.p1.webp" "Accretion p1") %>
