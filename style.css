@@ -56,6 +56,10 @@ pre {
   color: var(--color-foreground-codeblock);
 }
 
+pre:has(code) {
+  margin-bottom: 1rem;
+}
+
 pre code {
   background-color: transparent;
   padding: 0;
@@ -121,16 +125,19 @@ footer hr {
 }
 
 .card-container.card-container-2 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  ---columns: 2;
-  ---column-gap: 1rem;
-  gap: var(--tbl-gap);
-  padding-top: 1rem;
+  columns: 2;
+  column-gap: 1rem;
 }
 
 .card-container.card-container-2>* {
-  ---break-inside: avoid;
+  break-inside: avoid;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .card-container.card-container-2 {
+    columns: 1;
+  }
 }
 
 .math {
@@ -479,160 +486,160 @@ pre>code.sourceCode>span>a:first-child::before {
   text-decoration: underline;
 }
 
-main code span.al {
+#main code span {
+  color: var(--color-foreground-codeblock);
+}
+
+/* Alert */
+#main code span.al {
   color: #ff0000;
   font-weight: bold;
 }
 
-/* Alert */
-main code span.an {
+/* Annotation */
+#main code span.an {
   color: #60a0b0;
   font-weight: bold;
   font-style: italic;
 }
 
-/* Annotation */
-main code span.at {
+/* Attr */
+#main code span.at {
   color: #90a0a0;
 }
 
-/* Attribute */
-main code span.bn {
+/* BaseN */
+#main code span.bn {
   color: #40a070;
 }
 
-/* BaseN */
-main code span.bu {
+/* Builtin */
+#main code span.bu {
   color: #009090;
 }
 
-/* BuiltIn */
-main code span.cf {
+/* Controlflow */
+#main code span.cf {
   color: #007070;
   font-weight: bold;
 }
 
-/* ControlFlow */
-main code span.ch {
+/* Char */
+#main code span.ch {
   color: #4070a0;
 }
 
-/* Char */
-main code span.cn {
+/* Constant */
+#main code span.cn {
   color: #880000;
 }
 
-/* Constant */
-main code span.co {
-  color: #60a0b0;
-  font-style: italic;
-}
-
 /* Comment */
-main code span.cv {
+#main code span.co {
   color: #60a0b0;
-  font-weight: bold;
   font-style: italic;
 }
 
 /* CommentVar */
-main code span.do {
+#main code span.cv {
+  color: #60a0b0;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* Doc */
+#main code span.do {
   color: #ba2121;
   font-style: italic;
 }
 
-/* Documentation */
-main code span.dt {
+/* DataType */
+#main code span.dt {
   color: #902000;
 }
 
-/* DataType */
-main code span.dv {
-  color: #40a070;
-}
-
 /* DecVal */
-main code span.er {
-  color: white;
+#main code span.dv {
+  color: #40a070;
 }
 
 /* Error */
-main code span.ex {}
+#main code span.er {}
 
 /* Extension */
-main code span.fl {
-  color: #40a070;
+#main code span.ex {
+  color: #007070;
+  font-weight: bold;
 }
 
 /* Float */
-main code span.fu {
-  color: #007070;
+#main code span.fl {
+  color: #40a070;
 }
 
 /* Function */
-main code span.im {
+#main code span.fu {}
+
+/* Import */
+#main code span.im {
   color: #009090;
   font-weight: bold;
 }
 
-/* Import */
-main code span.in {
+/* Info */
+#main code span.in {
   color: #60a0b0;
   font-weight: bold;
   font-style: italic;
-}
-
-/* Information */
-main code span.kw {
-  color: #007070;
-  font-weight: bold;
 }
 
 /* Keyword */
-main code span.op {
-  color: #666666;
+#main code span.kw {
+  color: #007070;
+  font-weight: bold;
 }
 
-/* Operator */
-main code span.ot {
-  color: #007070;
+/* Op */
+#main code span.op {
+  color: #999999;
 }
 
 /* Other */
-main code span.pp {
+#main code span.ot {
+  color: #007070;
+}
+
+/* Preproc */
+#main code span.pp {
   color: #bc7a00;
 }
 
-/* Preprocessor */
-main code span.sc {
+/* Special char */
+#main code span.sc {
   color: #4070a0;
 }
 
-/* SpecialChar */
-main code span.ss {
-  color: white;
-}
+/* Spec string */
+#main code span.ss {}
 
-/* SpecialString */
-main code span.st {
+/* String */
+#main code span.st {
   color: #b3f6c0;
 }
 
-/* String */
-main code span.va {
+/* Var */
+#main code span.va {
   color: #81a2be;
 }
 
-/* Variable */
-main code span.vs {
+/* Verbatim str */
+#main code span.vs {
   color: #4070a0;
 }
 
-/* VerbatimString */
-main code span.wa {
+/* Warning */
+#main code span.wa {
   color: #60a0b0;
   font-weight: bold;
   font-style: italic;
 }
-
-/* Warning */

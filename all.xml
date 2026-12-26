@@ -1059,20 +1059,6 @@ else.</p>
 
 ]]>
 </description></item>
-<item><guid>hope</guid>
-<title>Hope</title>
-<link>https://ediblemonad.dev/creative-coding/hope</link>
-<comments>https://ediblemonad.dev/creative-coding/hope</comments>
-
-<description>
-<![CDATA[
-<h1 id="hope">Hope</h1>
-<div class="image-container"><audio src="/cc/hope.mp3" controls="true"></audio></div>
-
-<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/uiua-creative-coding/tree/5-polyrhythms/main.ua">code</a></p>
-
-]]>
-</description></item>
 <item><guid>vacation</guid>
 <title>Vacation</title>
 <link>https://ediblemonad.dev/creative-coding/vacation</link>
@@ -1084,6 +1070,133 @@ else.</p>
 <div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/vacation.png"><img src="/cc/vacation.png" alt="Vacation" title="Vacation" loading="lazy"></img></a></div>
 
 <p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/vacation.glsl">code</a></p>
+
+]]>
+</description></item>
+<item><guid>shit2</guid>
+<title>Shit 2</title>
+<link>https://ediblemonad.dev/creative-coding-music/shit2</link>
+<comments>https://ediblemonad.dev/creative-coding-music/shit2</comments>
+
+<description>
+<![CDATA[
+<h1 id="shit-2">Shit 2</h1>
+<div class="image-container"><audio src="/cc/moosic/moosic.p1.mp3" controls="true"></audio></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/moosic/p1.fnl">code</a></p>
+
+]]>
+</description></item>
+<item><guid>shit1</guid>
+<title>Shit 1</title>
+<link>https://ediblemonad.dev/creative-coding-music/shit1</link>
+<comments>https://ediblemonad.dev/creative-coding-music/shit1</comments>
+
+<description>
+<![CDATA[
+<h1 id="shit-1">Shit 1</h1>
+<p>Written in
+<a target="_blank _parent" rel="noopener" href="https://www.uiua.org/">uiua</a></p>
+<div class="image-container"><audio src="/cc/hope.mp3" controls="true"></audio></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/uiua-creative-coding/tree/5-polyrhythms/main.ua">code</a></p>
+
+]]>
+</description></item>
+<item><guid>sqlmariobros</guid>
+<title>SQL Mario bros.</title>
+<link>https://ediblemonad.dev/creative-coding-music/sqlmariobros</link>
+<comments>https://ediblemonad.dev/creative-coding-music/sqlmariobros</comments>
+
+<description>
+<![CDATA[
+<h1 id="sql-mario-bros">SQL Mario bros.</h1>
+<p>Super mario bros theme song written in SQL (sqlite) using
+<a target="_blank _parent" rel="noopener" href="https://sqlite.org/lang_with.html#recursive_common_table_expressions">recursive
+CTEs</a></p>
+<div class="image-container"><audio src="/cc/sql-mario-bros.mp3" controls="true"></audio></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/sqlite-creative-coding/tree/src/supermariobros.audio.sql">code</a></p>
+
+]]>
+</description></item>
+<item><guid>2026-12-26-what-the-fuck-is-sound-1</guid>
+<title>What the fuck is sound? Part 1</title>
+<link>https://ediblemonad.dev/coding4fun/2026-12-26-what-the-fuck-is-sound-1</link>
+<comments>https://ediblemonad.dev/coding4fun/2026-12-26-what-the-fuck-is-sound-1</comments>
+<pubDate>2026-12-26</pubDate>
+<description>
+<![CDATA[
+<h1 id="what-the-fuck-is-sound-part-1">What the fuck is sound? Part
+1</h1>
+<p>I breifly experiment with generating sound with code every now and
+then and always come out the other end with more questions than answers.
+So I looked those questions up online, got the answers and then forget
+those answers. Recently I decided to pay a bit more attention to sound
+and the math behind it than I usually do. I still have more questions
+than answers but that ratio is lower than it was before and that's
+called progress. This post is me writing my thoughts down before I
+forget it all forever. Too much info for a single post though so will do
+a few of these. All the code here will use
+<a target="_blank _parent" rel="noopener" href="https://fennel-lang.org/">fennel</a>
+because that's what I'm using
+<a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree">here</a>.</p>
+<p>To generate sound, you must generate wave:</p>
+<ul>
+<li>At first there was time. Time goes from 0 to however long time needs
+to go.</li>
+<li>At each moment, have to define a value between -1 to 1. This is the
+amplitude of the wave.</li>
+<li>Now you need to define a "moment". To do that, you specify a sample
+rate which is how often in a second you record the amplitude of the
+wave.</li>
+</ul>
+<p>Some code:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode fennel"><code class="sourceCode fennel"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>(<span class="ex">local</span><span class="fu"> sample-rate </span><span class="dv">8000</span>) <span class="co">;; samples per second</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>(<span class="ex">local</span><span class="fu"> duration </span><span class="dv">5</span>) <span class="co">;; seconds</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>(<span class="ex">local</span><span class="fu"> sample-count </span>(<span class="op">*</span> duration sample-rate))</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>(<span class="ex">fn</span><span class="fu"> get-amplitude </span>[time]) <span class="co">;; TODO</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>(<span class="ex">fn</span><span class="fu"> samples-&gt;bytes </span>[samples]) <span class="co">;; TODO</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>(<span class="ex">fn</span><span class="fu"> make-sound </span>[]</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  (<span class="ex">local</span><span class="fu"> samples </span>[])</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">for</span> [i <span class="dv">1</span> sample-count]</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    (<span class="kw">let</span> [time (<span class="op">/</span> i sample-rate)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>          amplitude (get-amplitude time)]</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>      (<span class="kw">table</span>.insert samples amplitude)))</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>  (samples-&gt;bytes samples))</span></code></pre></div>
+<p>One function we haven't defined is <code>get-amplitude</code> which
+is what defines the sound. The simplest one to make is a sine wave.</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode fennel"><code class="sourceCode fennel"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>(<span class="ex">fn</span><span class="fu"> get-amplitude </span>[t]</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">let</span> [frequency <span class="dv">440</span>]</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    (<span class="kw">math</span>.sin (<span class="op">*</span> t <span class="dv">2</span> <span class="kw">math</span>.pi frequency))))</span></code></pre></div>
+<p>The <span class="math inline">2<em>π</em><em>t</em></span> convert
+time <code>t</code> to phase. <code>math.sin</code> turn that into a
+sine wave going from -1 to 1. That gives us our simple
+<code>440Hz</code> sound wave (A4 piano note).</p>
+<p>The other function we haven't defined is
+<code>samples-&gt;bytes</code> which is what converts the sound wave
+into bytes. There are a few different binary formats we could use but to
+keep things simple, we can go with <code>u8</code> format that uses
+unsigned 8-bit integers. Our amplitude value ranges from <code>-1</code>
+to <code>1</code> (floating) but for u8, the value must go from
+<code>0</code> to <code>255</code> (integer) so we need to adjust
+that.</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode fennel"><code class="sourceCode fennel"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>(<span class="ex">fn</span><span class="fu"> samples-&gt;bytes </span>[samples]</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  (<span class="ex">local</span><span class="fu"> bytes </span>[])</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">each</span> [_ sample (<span class="kw">ipairs</span> samples)]</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    (<span class="kw">let</span> [byte (<span class="kw">string</span>.char (<span class="kw">math</span>.floor (<span class="op">*</span> <span class="dv">255</span> (<span class="op">/</span> (<span class="op">+</span> sample <span class="dv">1</span>) <span class="dv">2</span>))))]</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>      (<span class="kw">table</span>.insert bytes byte)))</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">table</span>.concat bytes))</span></code></pre></div>
+<p>The <code>string.char</code> here is a lua thing to convert our
+integer (unicode) to a string.</p>
+<p>Thats all you need to generate a tone. Will do more of these posts
+later covering different types of sounds, different musical instruments
+and binary formats. Bye.</p>
 
 ]]>
 </description></item>

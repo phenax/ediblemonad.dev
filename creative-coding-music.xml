@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Creative coding music</title>
+<link>https://ediblemonad.dev/creative-coding-music</link>
+<language>en-us</language>
+<image><url>https://ediblemonad.dev/logo.png</url>
+<title>Ediblemonad</title>
+<link>https://ediblemonad.dev</link></image>
+<description>Creating music with code</description>
+<item><guid>shit2</guid>
+<title>Shit 2</title>
+<link>https://ediblemonad.dev/creative-coding-music/shit2</link>
+<comments>https://ediblemonad.dev/creative-coding-music/shit2</comments>
+
+<description>
+<![CDATA[
+<h1 id="shit-2">Shit 2</h1>
+<div class="image-container"><audio src="/cc/moosic/moosic.p1.mp3" controls="true"></audio></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/art-playground-love/tree/art/moosic/p1.fnl">code</a></p>
+
+]]>
+</description></item>
+<item><guid>shit1</guid>
+<title>Shit 1</title>
+<link>https://ediblemonad.dev/creative-coding-music/shit1</link>
+<comments>https://ediblemonad.dev/creative-coding-music/shit1</comments>
+
+<description>
+<![CDATA[
+<h1 id="shit-1">Shit 1</h1>
+<p>Written in
+<a target="_blank _parent" rel="noopener" href="https://www.uiua.org/">uiua</a></p>
+<div class="image-container"><audio src="/cc/hope.mp3" controls="true"></audio></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/uiua-creative-coding/tree/5-polyrhythms/main.ua">code</a></p>
+
+]]>
+</description></item>
+<item><guid>sqlmariobros</guid>
+<title>SQL Mario bros.</title>
+<link>https://ediblemonad.dev/creative-coding-music/sqlmariobros</link>
+<comments>https://ediblemonad.dev/creative-coding-music/sqlmariobros</comments>
+
+<description>
+<![CDATA[
+<h1 id="sql-mario-bros">SQL Mario bros.</h1>
+<p>Super mario bros theme song written in SQL (sqlite) using
+<a target="_blank _parent" rel="noopener" href="https://sqlite.org/lang_with.html#recursive_common_table_expressions">recursive
+CTEs</a></p>
+<div class="image-container"><audio src="/cc/sql-mario-bros.mp3" controls="true"></audio></div>
+
+<p><a target="_blank _parent" rel="noopener" href="https://git.ediblemonad.dev/sqlite-creative-coding/tree/src/supermariobros.audio.sql">code</a></p>
+
+]]>
+</description></item></channel></rss>
