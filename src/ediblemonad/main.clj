@@ -62,7 +62,9 @@
 
 (defn exec-pandoc [^String inputfile ^String outputfile ^Configuration {:keys [title-suffix template headers footers stylesheets metadata]} & [{:keys [shift-heading-level-by standalone?]}]]
   (let [mkargs (fn [arg vals] (->> (remove nil? vals) (map #(conj [arg] %)) flatten))
-        args (flatten ["--from=gfm" "--to=html" (if standalone? "--standalone" [])
+        args (flatten ["--from=gfm" "--to=html"
+                       "--syntax-definition=src/syntax/fennel.xml" ;; for fennel syntax
+                       (if standalone? "--standalone" [])
                        (str "--shift-heading-level-by=" (or shift-heading-level-by 0))
                        (mkargs "--css" stylesheets)
                        (mkargs "--template" [template])
