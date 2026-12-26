@@ -121,16 +121,19 @@ footer hr {
 }
 
 .card-container.card-container-2 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  ---columns: 2;
-  ---column-gap: 1rem;
-  gap: var(--tbl-gap);
-  padding-top: 1rem;
+  columns: 2;
+  column-gap: 1rem;
 }
 
 .card-container.card-container-2>* {
-  ---break-inside: avoid;
+  break-inside: avoid;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .card-container.card-container-2 {
+    columns: 1;
+  }
 }
 
 .math {

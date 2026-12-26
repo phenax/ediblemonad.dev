@@ -8,7 +8,8 @@
 
 I make stuff:
 - [Projects](/projects)
-- [Creative coding](/creative-coding)
+- [Creative coding art](/creative-coding)
+- [Creative coding music](/creative-coding-music)
 - <%= (external-link "https://desmos.ediblemonad.dev" "Desmos experiments") %>
 
 ---

@@ -14,6 +14,7 @@
           :blog {:type :articles}
           :coding4fun {:type :articles}
           :creative-coding {:type :articles :article-slug #"^\d+-(.*)"}
+          :creative-coding-music {:type :articles :article-slug #"^\d+-(.*)"}
           :games {:type :articles}
           :hardware {:type :articles}
           :music {:type :articles}
