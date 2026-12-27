@@ -6,4 +6,4 @@
 Things getting complicated? Another coat of paint oughta do it.
 <% ) %>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-love/tree/art/shells/shells.glsl" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-love/tree/art/shells/shells.glsl"}) %>

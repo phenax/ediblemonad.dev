@@ -14,4 +14,4 @@
 <% ) %>
 </div>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/kotlin/blood/BloodProgram.kt" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/kotlin/blood/BloodProgram.kt"}) %>

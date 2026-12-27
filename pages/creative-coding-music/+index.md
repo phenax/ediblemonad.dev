@@ -2,5 +2,10 @@
 
 Experimenting with creating music using code
 
-<%= (show-articles page inline-article-card) %>
+<%= (let [footer (fn [{:keys [meta]}]
+                    (let [code-link (:code @meta)]
+                      (when code-link
+                        (elem :div {:class "footer-left"}
+                          (external-link code-link "code")))))]
+      (show-articles page inline-article-card {:footer footer})) %>
 

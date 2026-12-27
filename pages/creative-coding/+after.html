@@ -1,4 +1,9 @@
-<% (when (:date page) %>
-  <div class="post-date centered-content"><%= (:date page) %></div>
-<% ) %>
+<div class="centered-content">
+  <%= (let [code (:code @(:meta page))]
+        (when code (external-link code "code"))) %>
+
+  <% (when (:date page) %>
+    <%= (:date page) %>
+  <% ) %>
+</div>
 <%= (comment-section) %>

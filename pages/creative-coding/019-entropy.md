@@ -21,5 +21,5 @@ An exploration of randomness
 
 <br />
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-love/tree/art/entropy" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-love/tree/art/entropy"}) %>
 

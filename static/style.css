@@ -241,12 +241,22 @@ li:has(.card) {
 
 .inline-card-footer {
   text-align: right;
-  padding-bottom: 0.7rem;
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  font-size: 0.9rem;
 }
 
-.inline-card-footer-open-link {
-  font-size: 0.84rem;
+.footer-left {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+  align-items: center;
 }
+
+.inline-card-footer-open-link {}
 
 .post-date {
   font-size: 0.8rem;

@@ -25,5 +25,5 @@
 
 <br />
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-love/tree/art/flow" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-love/tree/art/flow"}) %>
 

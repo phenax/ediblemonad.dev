@@ -6,4 +6,4 @@ He's not wearing anything under that
 
 <%= (image "/cc/cloak.png" "Cloak") %>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/cloak.glsl" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/cloak.glsl"}) %>

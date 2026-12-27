@@ -45,4 +45,4 @@ My hands are tied as I hit a brick wall and get stuck between a rock and a hard 
 <br />
 <% ) %>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-love/tree/art/constraints" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-love/tree/art/constraints"}) %>

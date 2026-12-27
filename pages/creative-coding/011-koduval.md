@@ -6,4 +6,4 @@ Koduval is a tool used for cutting open coconuts (among other things) in south I
 
 <%= (image "/cc/koduval.png" "Koduval") %>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/koduval.glsl" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-openrndr/tree/src/main/resources/shaders/koduval.glsl"}) %>

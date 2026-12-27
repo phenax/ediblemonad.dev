@@ -11,4 +11,4 @@
 <% ) %>
 </div>
 
-<%= (external-link "https://git.ediblemonad.dev/art-playground-love/tree/art/kaleidoscope" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/art-playground-love/tree/art/kaleidoscope"}) %>

@@ -73,6 +73,7 @@
 (defn default-bindings [^Configuration config ^hash-map context]
   {:get-link (fn [s & args]
                (apply get-page-link (get (:routes config) s) s args))
+   :elem elem
    :link (fn [route text & [attrs]]
            (let [href (get-page-link (get (:routes config) (if (list? route) (first route) route)) route)]
              (make-link href text attrs)))
@@ -103,11 +104,12 @@
                                       (if (nil? (:autoplay attrs)) {}
                                           {:preload "none" :autoplay "autoplay" :muted "true"})))))
    :build-year (fn [] (.format (java.text.SimpleDateFormat. "yyyy") (new java.util.Date)))
-   :inline-article-card (fn [{:keys [open-text]} ^Page {:keys [route route-cfg slug embedded-content date]}]
+   :inline-article-card (fn [{:keys [open-text footer]} ^Page {:keys [route route-cfg slug embedded-content date] :as page}]
                           (let [href (get-page-link route-cfg route slug)]
                             (elem :li {:class "inline-card"}
                                   "\n\n" embedded-content "\n\n" (elem :div {:class "post-date"} date)
                                   (elem :div {:class "inline-card-footer"}
+                                        (elem :div {:style "flex: 1;"} (when (not (nil? footer)) (footer page)))
                                         (when (:article-pages? route-cfg)
                                           (make-link href (or open-text "open/comment ⇒") {:class "inline-card-footer-open-link"}))))))
    :link-article-card (fn [_opts ^Page {:keys [meta route output route-cfg slug date]}]

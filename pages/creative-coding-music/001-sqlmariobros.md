@@ -4,4 +4,4 @@ Super mario bros theme song written in SQL (sqlite) using <%= (external-link "ht
 
 <%= (audio "/cc/sql-mario-bros.mp3") %>
 
-<%= (external-link "https://git.ediblemonad.dev/sqlite-creative-coding/tree/src/supermariobros.audio.sql" "code") %>
+<% (meta {:code "https://git.ediblemonad.dev/sqlite-creative-coding/tree/src/supermariobros.audio.sql"}) %>
