@@ -623,6 +623,18 @@ and a hard place</p>
 
 ]]>
 </description></item>
+<item><guid>threshold</guid>
+<title>Threshold</title>
+<link>https://ediblemonad.dev/creative-coding/threshold</link>
+<comments>https://ediblemonad.dev/creative-coding/threshold</comments>
+
+<description>
+<![CDATA[
+<h1 id="threshold">Threshold</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/doorway.doorway.webp"><img src="/cc/doorway.doorway.webp" alt="Threshold" title="Threshold" loading="lazy"></img></a></div>
+
+]]>
+</description></item>
 <item><guid>kaleidoblot</guid>
 <title>Kaleidoblot (collection)</title>
 <link>https://ediblemonad.dev/creative-coding/kaleidoblot</link>
@@ -644,16 +656,17 @@ and a hard place</p>
 
 ]]>
 </description></item>
-<item><guid>finally-safe</guid>
-<title>Safe at last</title>
-<link>https://ediblemonad.dev/creative-coding/finally-safe</link>
-<comments>https://ediblemonad.dev/creative-coding/finally-safe</comments>
+<item><guid>avoidance</guid>
+<title>Avoidance</title>
+<link>https://ediblemonad.dev/creative-coding/avoidance</link>
+<comments>https://ediblemonad.dev/creative-coding/avoidance</comments>
 
 <description>
 <![CDATA[
-<h1 id="safe-at-last">Safe at last</h1>
-<p>He protec cuz he too afraid of attac</p>
-<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/safe.png"><img src="/cc/safe.png" alt="Finally safe" title="Finally safe" loading="lazy"></img></a></div>
+<h1 id="avoidance">Avoidance</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" title="Avoidance" loading="lazy"></img></a></div>
+
+<p>I like it here. Kinda cozy. Can't stay forever, though.</p>
 
 ]]>
 </description></item>
@@ -695,17 +708,16 @@ and a hard place</p>
 
 ]]>
 </description></item>
-<item><guid>avoidance</guid>
-<title>Avoidance</title>
-<link>https://ediblemonad.dev/creative-coding/avoidance</link>
-<comments>https://ediblemonad.dev/creative-coding/avoidance</comments>
+<item><guid>finally-safe</guid>
+<title>Safety</title>
+<link>https://ediblemonad.dev/creative-coding/finally-safe</link>
+<comments>https://ediblemonad.dev/creative-coding/finally-safe</comments>
 
 <description>
 <![CDATA[
-<h1 id="avoidance">Avoidance</h1>
-<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" title="Avoidance" loading="lazy"></img></a></div>
-
-<p>I like it here. Kinda cozy. Can't stay forever, though.</p>
+<h1 id="safety">Safety</h1>
+<p>He protec cuz he too afraid of attac</p>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/safe.png"><img src="/cc/safe.png" alt="Safety" title="Safety" loading="lazy"></img></a></div>
 
 ]]>
 </description></item>
@@ -1142,6 +1154,20 @@ class="sourceCode fennel"><code class="sourceCode fennel"><span id="cb3-1"><a hr
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">table</span>.concat bytes))</span></code></pre></div>
 <p>The <code>string.char</code> here is a lua thing to convert our
 integer (unicode) to a string.</p>
+<p>Write the output string into a file and you have a PCM music file
+that you can play with
+<code>ffplay -f u8 -ar 8000 -ch_layout mono -autoexit filename.pcm</code>.
+The command specifies the format (u8) and sample rate (8000) we used in
+our code and <code>-ch_layout mono</code> tells it that theres only a
+single mono channel instead of stereo or some weird layout. You can also
+just stream the output directly into the ffplay instead of writing to a
+file.</p>
+<p>Don't like pcm? Save it into an mp3 file (or whatever) by piping the
+pcm output to
+<code>ffmpeg -f u8 -ar 8000 -ch_layout mono -i - -b:a 64k whateverfilename.mp3</code>.
+The option <code>-b:a</code> sets the bitrate for the output file. For
+8000Hz sample rate, 64k is plenty but for higher sample rates, we could
+increase the bitrate as well.</p>
 <p>Thats all you need to generate a tone. Will do more of these posts
 later covering different types of sounds, different musical instruments
 and binary formats. Bye.</p>

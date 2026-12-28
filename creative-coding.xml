@@ -49,6 +49,18 @@ and a hard place</p>
 
 ]]>
 </description></item>
+<item><guid>threshold</guid>
+<title>Threshold</title>
+<link>https://ediblemonad.dev/creative-coding/threshold</link>
+<comments>https://ediblemonad.dev/creative-coding/threshold</comments>
+
+<description>
+<![CDATA[
+<h1 id="threshold">Threshold</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/doorway.doorway.webp"><img src="/cc/doorway.doorway.webp" alt="Threshold" title="Threshold" loading="lazy"></img></a></div>
+
+]]>
+</description></item>
 <item><guid>kaleidoblot</guid>
 <title>Kaleidoblot (collection)</title>
 <link>https://ediblemonad.dev/creative-coding/kaleidoblot</link>
@@ -70,16 +82,17 @@ and a hard place</p>
 
 ]]>
 </description></item>
-<item><guid>finally-safe</guid>
-<title>Safe at last</title>
-<link>https://ediblemonad.dev/creative-coding/finally-safe</link>
-<comments>https://ediblemonad.dev/creative-coding/finally-safe</comments>
+<item><guid>avoidance</guid>
+<title>Avoidance</title>
+<link>https://ediblemonad.dev/creative-coding/avoidance</link>
+<comments>https://ediblemonad.dev/creative-coding/avoidance</comments>
 
 <description>
 <![CDATA[
-<h1 id="safe-at-last">Safe at last</h1>
-<p>He protec cuz he too afraid of attac</p>
-<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/safe.png"><img src="/cc/safe.png" alt="Finally safe" title="Finally safe" loading="lazy"></img></a></div>
+<h1 id="avoidance">Avoidance</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" title="Avoidance" loading="lazy"></img></a></div>
+
+<p>I like it here. Kinda cozy. Can't stay forever, though.</p>
 
 ]]>
 </description></item>
@@ -121,17 +134,16 @@ and a hard place</p>
 
 ]]>
 </description></item>
-<item><guid>avoidance</guid>
-<title>Avoidance</title>
-<link>https://ediblemonad.dev/creative-coding/avoidance</link>
-<comments>https://ediblemonad.dev/creative-coding/avoidance</comments>
+<item><guid>finally-safe</guid>
+<title>Safety</title>
+<link>https://ediblemonad.dev/creative-coding/finally-safe</link>
+<comments>https://ediblemonad.dev/creative-coding/finally-safe</comments>
 
 <description>
 <![CDATA[
-<h1 id="avoidance">Avoidance</h1>
-<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" title="Avoidance" loading="lazy"></img></a></div>
-
-<p>I like it here. Kinda cozy. Can't stay forever, though.</p>
+<h1 id="safety">Safety</h1>
+<p>He protec cuz he too afraid of attac</p>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/safe.png"><img src="/cc/safe.png" alt="Safety" title="Safety" loading="lazy"></img></a></div>
 
 ]]>
 </description></item>

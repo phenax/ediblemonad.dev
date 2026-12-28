@@ -80,6 +80,20 @@ class="sourceCode fennel"><code class="sourceCode fennel"><span id="cb3-1"><a hr
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">table</span>.concat bytes))</span></code></pre></div>
 <p>The <code>string.char</code> here is a lua thing to convert our
 integer (unicode) to a string.</p>
+<p>Write the output string into a file and you have a PCM music file
+that you can play with
+<code>ffplay -f u8 -ar 8000 -ch_layout mono -autoexit filename.pcm</code>.
+The command specifies the format (u8) and sample rate (8000) we used in
+our code and <code>-ch_layout mono</code> tells it that theres only a
+single mono channel instead of stereo or some weird layout. You can also
+just stream the output directly into the ffplay instead of writing to a
+file.</p>
+<p>Don't like pcm? Save it into an mp3 file (or whatever) by piping the
+pcm output to
+<code>ffmpeg -f u8 -ar 8000 -ch_layout mono -i - -b:a 64k whateverfilename.mp3</code>.
+The option <code>-b:a</code> sets the bitrate for the output file. For
+8000Hz sample rate, 64k is plenty but for higher sample rates, we could
+increase the bitrate as well.</p>
 <p>Thats all you need to generate a tone. Will do more of these posts
 later covering different types of sounds, different musical instruments
 and binary formats. Bye.</p>
