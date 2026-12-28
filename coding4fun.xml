@@ -6,24 +6,6 @@
 <title>Ediblemonad</title>
 <link>https://ediblemonad.dev</link></image>
 <description>I like coding for fun</description>
-<item><guid>2027-01-02-what-the-fuck-is-sound-2</guid>
-<title>What the fuck is sound? Part 2</title>
-<link>https://ediblemonad.dev/coding4fun/2027-01-02-what-the-fuck-is-sound-2</link>
-<comments>https://ediblemonad.dev/coding4fun/2027-01-02-what-the-fuck-is-sound-2</comments>
-<pubDate>2027-01-02</pubDate>
-<description>
-<![CDATA[
-<h1 id="what-the-fuck-is-sound-part-2">What the fuck is sound? Part
-2</h1>
-<ul>
-<li><a href="/coding4fun/2026-12-26-what-the-fuck-is-sound-1.md">Part
-1</a></li>
-<li>Part 2 (this one)</li>
-</ul>
-<p>Time for some more sound stuff. This one</p>
-
-]]>
-</description></item>
 <item><guid>2026-12-26-what-the-fuck-is-sound-1</guid>
 <title>What the fuck is sound? Part 1</title>
 <link>https://ediblemonad.dev/coding4fun/2026-12-26-what-the-fuck-is-sound-1</link>
@@ -33,11 +15,6 @@
 <![CDATA[
 <h1 id="what-the-fuck-is-sound-part-1">What the fuck is sound? Part
 1</h1>
-<ul>
-<li>Part 1 (this one)</li>
-<li><a href="/coding4fun/2027-01-02-what-the-fuck-is-sound-2">Part
-2</a></li>
-</ul>
 <p>I breifly experiment with generating sound with code every now and
 then and always come out the other end with more questions than answers.
 So I looked those questions up online, got the answers and then forget

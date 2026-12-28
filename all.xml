@@ -1080,24 +1080,6 @@ CTEs</a></p>
 
 ]]>
 </description></item>
-<item><guid>2027-01-02-what-the-fuck-is-sound-2</guid>
-<title>What the fuck is sound? Part 2</title>
-<link>https://ediblemonad.dev/coding4fun/2027-01-02-what-the-fuck-is-sound-2</link>
-<comments>https://ediblemonad.dev/coding4fun/2027-01-02-what-the-fuck-is-sound-2</comments>
-<pubDate>2027-01-02</pubDate>
-<description>
-<![CDATA[
-<h1 id="what-the-fuck-is-sound-part-2">What the fuck is sound? Part
-2</h1>
-<ul>
-<li><a href="/coding4fun/2026-12-26-what-the-fuck-is-sound-1.md">Part
-1</a></li>
-<li>Part 2 (this one)</li>
-</ul>
-<p>Time for some more sound stuff. This one</p>
-
-]]>
-</description></item>
 <item><guid>2026-12-26-what-the-fuck-is-sound-1</guid>
 <title>What the fuck is sound? Part 1</title>
 <link>https://ediblemonad.dev/coding4fun/2026-12-26-what-the-fuck-is-sound-1</link>
@@ -1107,11 +1089,6 @@ CTEs</a></p>
 <![CDATA[
 <h1 id="what-the-fuck-is-sound-part-1">What the fuck is sound? Part
 1</h1>
-<ul>
-<li>Part 1 (this one)</li>
-<li><a href="/coding4fun/2027-01-02-what-the-fuck-is-sound-2">Part
-2</a></li>
-</ul>
 <p>I breifly experiment with generating sound with code every now and
 then and always come out the other end with more questions than answers.
 So I looked those questions up online, got the answers and then forget
@@ -1416,20 +1393,6 @@ of that spectrum, I need my escape hatches and they need to be pleasant.
 I've come to appreciate the stack-based escape hatches a lot more than
 the functional escape hatches with blocks using 𝕩 and the other spicy
 letters.</p>
-
-]]>
-</description></item>
-<item><guid>2026-12-11-art-is-human</guid>
-<title>Art is human</title>
-<link>https://ediblemonad.dev/random/2026-12-11-art-is-human</link>
-<comments>https://ediblemonad.dev/random/2026-12-11-art-is-human</comments>
-<pubDate>2026-12-11</pubDate>
-<description>
-<![CDATA[
-<h1 id="art-is-human">Art is human</h1>
-<p>One things I believe is essential for art is context. What elevates
-any work of art is the perspective, story, etc. behind it. Me throwing a
-piece of</p>
 
 ]]>
 </description></item>
