@@ -50,4 +50,8 @@ Our amplitude value ranges from `-1` to `1` (floating) but for u8, the value mus
 
 The `string.char` here is a lua thing to convert our integer (unicode) to a string.
 
+Write the output string into a file and you have a PCM music file that you can play with `ffplay -f u8 -ar 8000 -ch_layout mono -autoexit filename.pcm`. The command specifies the format (u8) and sample rate (8000) we used in our code and `-ch_layout mono` tells it that theres only a single mono channel instead of stereo or some weird layout. You can also just stream the output directly into the ffplay instead of writing to a file.
+
+Don't like pcm? Save it into an mp3 file (or whatever) by piping the pcm output to `ffmpeg -f u8 -ar 8000 -ch_layout mono -i - -b:a 64k whateverfilename.mp3`. The option `-b:a` sets the bitrate for the output file. For 8000Hz sample rate, 64k is plenty but for higher sample rates, we could increase the bitrate as well.
+
 Thats all you need to generate a tone. Will do more of these posts later covering different types of sounds, different musical instruments and binary formats. Bye.
