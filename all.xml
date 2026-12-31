@@ -635,6 +635,18 @@ and a hard place</p>
 
 ]]>
 </description></item>
+<item><guid>shadow</guid>
+<title>Shadow</title>
+<link>https://ediblemonad.dev/creative-coding/shadow</link>
+<comments>https://ediblemonad.dev/creative-coding/shadow</comments>
+
+<description>
+<![CDATA[
+<h1 id="shadow">Shadow</h1>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/shadow.shadow.webp"><img src="/cc/shadow.shadow.webp" alt="Shadow" title="Shadow" loading="lazy"></img></a></div>
+
+]]>
+</description></item>
 <item><guid>kaleidoblot</guid>
 <title>Kaleidoblot (collection)</title>
 <link>https://ediblemonad.dev/creative-coding/kaleidoblot</link>
@@ -664,9 +676,8 @@ and a hard place</p>
 <description>
 <![CDATA[
 <h1 id="avoidance">Avoidance</h1>
-<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" title="Avoidance" loading="lazy"></img></a></div>
-
 <p>I like it here. Kinda cozy. Can't stay forever, though.</p>
+<div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/ribs.ribs.webp"><img src="/cc/ribs.ribs.webp" alt="Avoidance" title="Avoidance" loading="lazy"></img></a></div>
 
 ]]>
 </description></item>
@@ -836,8 +847,10 @@ and a hard place</p>
   <div><h3>Crescent</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/circles/circles.p1.webp"><img src="/cc/circles/circles.p1.webp" alt="Crescent p1" title="Crescent p1" loading="lazy"></img></a></div></div>
   <div><h3>Bauhaus</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/circles/circles.p5.webp"><img src="/cc/circles/circles.p5.webp" alt="Bauhaus p5" title="Bauhaus p5" loading="lazy"></img></a></div></div>
 
+  <div><h3>Bubbles 1</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/circles/circles.p8.webp"><img src="/cc/circles/circles.p8.webp" alt="Bubbles 1 p8" title="Bubbles 1 p8" loading="lazy"></img></a></div></div>
   <div><h3>Flowers</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/circles/circles.p7.webp"><img src="/cc/circles/circles.p7.webp" alt="Flowers p7" title="Flowers p7" loading="lazy"></img></a></div></div>
   <div><h3>Recursion</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/circles/circles.p4.webp"><img src="/cc/circles/circles.p4.webp" alt="Recursion p4" title="Recursion p4" loading="lazy"></img></a></div></div>
+  <div><h3>Bubbles 2</h3><div class="image-container"><a target="_blank _parent" rel="noopener" href="/cc/circles/circles.p9.webp"><img src="/cc/circles/circles.p9.webp" alt="Bubbles 2 p9" title="Bubbles 2 p9" loading="lazy"></img></a></div></div>
 
 </div>
 
